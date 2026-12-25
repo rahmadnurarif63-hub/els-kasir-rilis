@@ -1,0 +1,20 @@
+{
+  "kode": 19,
+  "versi": "1.0.18",
+  "native": 2,
+  "file": "ELS-Kasir-v1.0.16.apk",
+  "ukuran": 52779009,
+  "sha256": "f4a6467ae4482c0c19b7a3127a35d83892e48a49617e02a565bcbeb3863ba386",
+  "apkKode": 17,
+  "kulit": "c3e04080da21329c02f8b938c8e1e19bee74b503a4cf72fc607f162eaa01d6b4",
+  "web": {
+    "file": "web-v1.0.18.zip",
+    "ukuran": 4921973,
+    "sha256": "c4c16680486123d843972c1f64f1c37294321479b5bf498ccc6d444398244f8f",
+    "ttd": "pWpnYP3LproZJlgAOJjWetE5yu8fDpdTVdNYHeXjOFVrJlLJGOEtB3+qcZyx+cZMVU0gKnPvdbPFN2VkG7Y7RixJ0retAHMRhWe5eUUoyW/2gxe2iivUzGFi9xUH97MOLsFeIYJPwVZcjgNunKCqEXs+UVglxoqbPVhpGkvcpWNAZ5X7W2MYrgvsGzXHgVKxztWIIaBzlKiUK9UOqYl4dvxSpJAFb4puByzBrfhf2EEuQ+gaZSq1+KxLgb4kIWt03BYIJyTTgt9qyi6O5NErB6NTnN/RKyTFBQ3TZn/YR7jYaDE95tSaB1DHVfy+kn4+Zo7SGyeaNmridXb0wptwkg=="
+  },
+  "catatan": [
+    "Versi baru cukup ketuk tombol biru, tanpa install APK",
+    "Pengecekan versi baru lebih sering"
+  ]
+}
